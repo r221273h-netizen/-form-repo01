@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BBMIT 2.2 Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    form {
+      width: 50%;
+      margin: 40px auto;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin-bottom: 10px;
+    }
+    input[type="text"], input[type="number"] {
+      width: 100%;
+      height: 40px;
+      margin-bottom: 20px;
+      padding: 10px;
+      border: 1px solid #ccc;
+    }
+    select {
+      width: 100%;
+      height: 40px;
+      margin-bottom: 20px;
+      padding: 10px;
+      border: 1px solid #ccc;
+    }
+    textarea {
+      width: 100%;
+      height: 100px;
+      margin-bottom: 20px;
+      padding: 10px;
+      border: 1px solid #ccc;
+    }
+    input[type="submit"] {
+      background-color: #4CAF50;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <h2>BBMIT 2.2 Registration Form</h2>
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="surname">Surname:</label>
+    <input type="text" id="surname" name="surname" required>
+
+    <label for="registration_number">Registration Number:</label>
+    <input type="number" id="registration_number" name="registration_number" required>
+
+    <label>Courses:</label>
+    <label><input type="checkbox" name="courses[]" value="Course 1: Business Research Methods"> Course 1: Business Research Methods</label><br>
+    <label><input type="checkbox" name="courses[]" value="Course 2: Systems Administration"> Course 2: Sytems Administration</label><br>
+    <label><input type="checkbox" name="courses[]" value="Course 3: Operating Systems"> Course 3: Operating Systems</label><br>
+    <label><input type="checkbox" name="courses[]" value="Course 4: Internet and Web Design"> Course 4: Internet and Web Design</label><br>
+    <label><input type="checkbox" name="courses[]" value="Course 5: Software Engineering"> Course 5: Software Engineering</label><br>
+    <label><input type="checkbox" name="courses[]" value="Course 5: Corporate Finance 1B"> Course 5: Corporate Finance 1B</label><br>
+
+    <label for="color">Favorite Color:</label>
+    <select id="color" name="color">
+      <option value="Purple">Purple</option>
+      <option value="Blue">Blue</option>
+      <option value="Green">Green</option>
+      <option value="Red">Red</option>
+      <option value="Other">Other</option>
+    </select>
+
+    <label for="signature">Signature:</label>
+    <textarea id="signature" name="signature" required></textarea>
+
+    <label for="date">Date:</label>
+    <input type="date" id="date" name="date" required>
+
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>
